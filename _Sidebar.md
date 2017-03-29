@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Overview & capabilities]]
-* [[User Documentation]]
+* [[User documentation]]
