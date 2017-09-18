@@ -1,4 +1,7 @@
 * [[Home]]
 * [[Overview & capabilities]]
 * [[Installation]]
+  * [[Linux]]
+  * [[OSX]]
+  * [[Windows]]
 * [[User documentation]]
