@@ -2,6 +2,12 @@ This page will guide you through the installation of CUPyDO and its dependices o
 
 ## Installation of dependencies
 
+### CMake
+
+CMake can be installed using the APT package manager:
+
+    $ sudo apt-get install cmake
+
 ### Python (version 2.7)
 
 Python 2.7 might be natively installed on your system. The command:
