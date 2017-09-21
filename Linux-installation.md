@@ -77,6 +77,6 @@ and for a parallel build:
 
 If all the dependencies are correctly set up on your system, the configuration should end without any error. Then simply use the command:
 
-    $ make
+    $ make install
 
 to build and install CUPyDO. All the libraries and the modules will be put in a _ccupydo_ directory.
