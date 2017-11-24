@@ -71,10 +71,6 @@ Configure the compilation using CMake. For a default serial build:
 
     $ cmake ..
 
-and for a parallel build:
-
-    $ cmake -DWITH_MPI=ON ..
-
 If all the dependencies are correctly set up on your system, the configuration should end without any error. Then simply use the command:
 
     $ make install
