@@ -80,4 +80,4 @@ to build and install CUPyDO. All the libraries and the modules will be put in a 
 ### Other options for building CUPyDO
 
 * **-DWITH_MPI=ON** (default = OFF) will compile the parallel version of CUPyDO. This requires MPI and PETSc (and their respective Python bindings)
-* **-DCMAKE_BUILD_TYPE=Debug** will compile a debug version of CUPyDO. The options -g -Wall and -Wextra are set to the compiler and will result in printing all the compilation warnings. Several debug messages are also printed on screen by CUPyDO during execution.
+* **-DCMAKE_BUILD_TYPE=Debug** (default = Release) will compile a debug version of CUPyDO. The options -g -Wall and -Wextra are set to the compiler and will result in printing all the compilation warnings. Several debug messages are also printed on screen by CUPyDO during execution.
