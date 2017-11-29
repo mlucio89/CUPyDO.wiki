@@ -218,6 +218,6 @@ The Algorithm is instantiated in order to set the coupling algorithm. Two main c
 * **comm** - the MPI communicator in case of parallel run (_None_ (default) if serial)
 
 **Advenced options**
-* AlgorithmIQN_ILS.useQR = (_bool_), uses QR decomposition as presented in Degroote _et al._ if true. Uses simple least square if false (not recommended!)
+* AlgorithmIQN_ILS.useQR = (_bool_), uses QR decomposition as presented in Degroote _et al._ if true. Uses simple least square if false (not recommended, default = _True_)
 * AlgorithmIQN_ILS.tollQR = (_float_), tolerance used for the QR decomposition (default = 1.0e-1)
 * AlgorithmIQN_ILS.qrFilter = (_string_), type of QR filtering. Possible choices are _Degroote1_, _Degroote2_ and _Haelterman_ (default)
