@@ -164,6 +164,9 @@ The Algorithm is instantiated in order to set the coupling algorithm. Two main c
 
     algorithm.run()
 
+**Advanced options**
+* Algorithm.writeInFSILoop = (_bool_), print information at each coupling iteration for each time step (unsteady computation, default = _False_) in the history file. _True_ by default for steady computation.
+
 ### Block Gauss-Seidel with static under-relaxation
 
     algorithm = FSICoupler.AlgorithmBGSStaticRelax(manager, fluidSolver, solidSolver, interpolator, criterion, nFSIIterMax, deltaT, timeTot, timeIterTreshold=-1, omega=1.0, comm=None)
