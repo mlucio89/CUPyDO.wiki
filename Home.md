@@ -4,4 +4,4 @@ CUPyDO is developed at the Aerospace and Mechanical Engineering Department of th
 
 ##  References
 
-Reference article: [CUPyDO - An integrated Python environment for coupled fluid-structure simulations](http://hdl.handle.net/2268/223804) (_Advances in Engineering Software_, 2018)
+Reference article: [CUPyDO - An integrated Python environment for coupled fluid-structure simulations](http://hdl.handle.net/2268/223804) (_Advances in Engineering Software_, 2018, in press)
